@@ -1,6 +1,6 @@
 # Ox and OxLite
 
-![The Ox window](screenshot.png)
+![Ox and OxLite](screenshot.png)
 
 **Ox** is a channel strip for the Mac: an Audio Unit effect with filters, a gate, a four-band equaliser with a live
 spectrum, a compressor, drive, a limiter and the output, all with live displays. Its three-fader QUICK mode sets the
@@ -10,8 +10,6 @@ instruments, drums, the mix bus and mastering.
 **OxLite** has all of Ox's sound behind just the QUICK panel: pick the source, set GATE, COMP and GAIN, and watch the
 meters, the spectrum and the gate, compressor and loudness displays. Presets saved in one open in the other.
 
-![The OxLite window](screenshot-lite.png)
-
 ## Requirements
 
 - macOS 12 or later
@@ -20,8 +18,9 @@ meters, the spectrum and the gate, compressor and loudness displays. Presets sav
 
 ## Download
 
-**[Download the latest version](https://github.com/nyfiction/ox-releases/releases/latest)**: one zip for Ox, one for OxLite. Each
-contains the installer, a READ ME FIRST, a Getting Started guide and the licences of the libraries it uses.
+**[Download the latest version](https://github.com/nyfiction/ox-releases/releases/latest)**: one zip with one installer for both
+plug-ins (its Customize button lets you install just one), a READ ME FIRST, a Getting Started guide for each and the
+licences of the libraries they use.
 
 ## Installing the first time ("Open Anyway")
 
@@ -47,4 +46,4 @@ they share with the other NY audio apps.
 Ox and OxLite were created by **Nir Yaniv**. They are built with **MakeASound**, the audio plug-in library by
 **Eyal Amir**, and his libraries eacp (the window and its graphics), Miro, EADataStructures, ESIMD and
 ResEmbed (MIT licence); Apple's AudioUnitSDK (Apache License 2.0); and NY's own EffectsCore (every sound) and
-MeterViews (the live displays) libraries. Their licence texts are in each zip's Licenses.txt.
+MeterViews (the live displays) libraries. Their licence texts are in the zip's Licenses.txt.
